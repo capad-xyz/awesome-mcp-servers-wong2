@@ -507,6 +507,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai)** - AI-powered web scraping library that creates scraping pipelines using natural language.- [ScrapeGraphAI](https://scrapegraphai.com)
 - **[Screeny](https://github.com/rohanrav/screeny)** - Privacy-first macOS MCP server that provides visual context for AI agents through window screenshots
 - **[Search1API](https://github.com/fatwang2/search1api-mcp)** - Search and crawl in one API
+- **[searchts](https://github.com/capad-xyz/searchts)** - Keyless web access for AI agents: an escalating open-source unlocker reads bot-walled pages as clean Markdown, plus multi-provider web search and video transcripts. No API keys required.
 - **[SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng)** - A Model Context Protocol Server for [SearXNG](https://docs.searxng.org)
 - **[Secure Fetch](https://github.com/appsec-innovation-labs/secure-mcp-fetch)** - Secure fetch to prevent access to local resources
 - **[Shadcn Registry Manager](https://github.com/reuvenaor/shadcn-registry-manager)** - MCP server for Shadcn UI, enabling automated, remote, or containerized project management via local or remote registries.
